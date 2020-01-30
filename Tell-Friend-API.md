@@ -54,3 +54,25 @@
     "isSuccess": true
 }
 ```
+## [x] 3.5 POST Edit Reward
+    POST /api/v1/tellFriend/editReward
+### Form Data:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|playerId|player Id ||Yes||
+|tellFriendRewardCount|tellFriendRewardCount ||Yes||
+###### Returns:
+```json
+{
+    "data": {
+        "message": "Success Update tellFriendRewardCount",
+        "player": {
+            "_id": "5d0a813399bc0c22540a03be",
+            "tellFriendRewardCount": 1,
+            "tellFriendCount": 1,
+            "tellFriendRewardDateTime": "2020-01-30T09:30:27.923Z"
+        }
+    },
+    "isSuccess": true
+}
+```
