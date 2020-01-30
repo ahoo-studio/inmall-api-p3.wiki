@@ -30,7 +30,7 @@
 ```
 
 ### 2.2 Get Data  History Player
-   GET /api/v1//historyPlayer/list/{playerId:string}
+   GET /api/v1/historyPlayer/list/{playerId:string}
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
