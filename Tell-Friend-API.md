@@ -54,7 +54,7 @@
     "isSuccess": true
 }
 ```
-## [x] 3.5 POST Edit Reward
+## [x] 3.4 POST Edit Reward
     POST /api/v1/tellFriend/editReward
 ### Form Data:
 | Field | Description | Optional |Default
