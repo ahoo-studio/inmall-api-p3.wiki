@@ -5,10 +5,13 @@
 ###### Form Data:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
-| title |title |No | 0 | No
-| detail |detail |No | 0 | No
 | playerId |playerId |No | 0 | No
 | shopId |shopId |No | 0 | Yes
+| itemId |itemId |No | 0 | Yes
+| line1 |line1 |No | 0 | Yes
+| line2 |line2 |No | 0 | Yes
+| line3 |line3 |No | 0 | Yes
+| line3 |line3 |No | 0 | Yes
 | activityType|activityType |No | 0 | No
 | iconType|iconType |No | 0 | No
 
