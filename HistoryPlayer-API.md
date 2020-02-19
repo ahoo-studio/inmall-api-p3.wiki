@@ -65,6 +65,7 @@
 | --- | -------------|---|---|
 |activityType|activityType|Yes||
 |iconType|iconType|Yes||
+|tag|tag|No||
 ###### Returns:
 ```json
 {
