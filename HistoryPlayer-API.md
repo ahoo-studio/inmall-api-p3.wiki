@@ -71,12 +71,27 @@
     "data": {
         "historyPlayer": [
             {
-                "_id": "5e327fa53f03ee68fbcbdc38",
+                "_id": "5e4cb4ff3f03ee9ef46ce067",
                 "activityType": "Used",
-                "created_at": "2020-01-30T07:03:01.181Z",
-                "detail": "a",
-                "iconType": 2,
-                "playerId": "5d21ccdebee077978cbeacda",
+                "created_at": "2020-02-19T04:09:35.061Z",
+                "iconType": 1,
+                "item": {
+                    "_id": "5bf51b1c9dc6d624f7398182",
+                    "itemAssertImageSlot1": "5c5d4117529e6.png",
+                    "itemAssertImageSlot2": "",
+                    "itemName": {
+                        "chi1": "French fries",
+                        "chi2": "French fries",
+                        "eng": "French fries",
+                        "thai": "เฟรนช์ฟรายส์"
+                    }
+                },
+                "itemId": "5bf51b1c9dc6d624f7398182",
+                "line1": "line1",
+                "line2": "line2",
+                "line3": "line3",
+                "line4": "line4",
+                "playerId": "5d038a3299bc0c225406b917",
                 "shop": {
                     "_id": "5be00fbf9dc6d6596c516cb3",
                     "filenameLogo1": "5d157bca022e5.jpg",
@@ -88,7 +103,7 @@
                     }
                 },
                 "shopId": "5be00fbf9dc6d6596c516cb3",
-                "title": "a"
+                "tag": "Vouchers"
             }
         ],
         "pageIndex": -1,
